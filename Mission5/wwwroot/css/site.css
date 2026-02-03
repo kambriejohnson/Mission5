@@ -1,0 +1,90 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin-bottom: 60px;
+}
+
+.form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
+  color: var(--bs-secondary-color);
+  text-align: end;
+}
+
+.form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
+  text-align: start;
+}
+
+/* --- Fun CSS styles --- */
+
+body {
+  background: linear-gradient(180deg, #ffffff 0%, #f7f7ff 100%);
+}
+
+.navbar {
+  border-radius: 16px;
+  margin-top: 14px;
+}
+
+.navbar-brand {
+  font-weight: 800;
+  letter-spacing: 0.2px;
+}
+
+h1, h2 {
+  letter-spacing: -0.3px;
+}
+
+h1 {
+  font-weight: 900;
+}
+
+.container main {
+  background: white;
+  border-radius: 18px;
+  padding: 26px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+}
+
+img {
+  box-shadow: 0 10px 22px rgba(0,0,0,0.10);
+}
+
+.btn-primary {
+  border-radius: 12px;
+  font-weight: 700;
+}
+
+footer {
+  font-size: 0.95rem;
+}
+
+.btn-primary {
+  background-color: #9b7b5a;
+  border-color: #9b7b5a;
+}
+
+.btn-primary:hover {
+  background-color: #86674a;
+  border-color: #86674a;
+}
+
+.display-4 {
+  font-family: 'Playfair Display', serif;
+  letter-spacing: 0.5px;
+}
